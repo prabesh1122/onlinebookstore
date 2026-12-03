@@ -1,0 +1,415 @@
+<!doctype html>
+
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Browse the book catalogue at The Reading Corner."
+      name="description"
+    />
+    <meta content="#17251f" name="theme-color" />
+    <title>Books | The Reading Corner</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a aria-label="The Reading Corner home" class="brand" href="index.html">
+          <span aria-hidden="true" class="brand-mark">R</span>
+          <span class="brand-name"
+            >THE READING CORNER<small>BOOKS · STORIES · DISCOVERY</small></span
+          >
+        </a>
+        <button
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          aria-label="Open navigation"
+          class="menu-toggle"
+        >
+          ☰
+        </button>
+        <nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+          <a href="index.html">Home</a
+          ><a aria-current="page" href="books.html">Books</a
+          ><a href="about.html">About</a><a href="gallery.html">Gallery</a
+          ><a href="offers.html">Offers</a><a href="contact.html">Contact</a
+          ><a href="cart.html">Cart (<span class="cart-count">0</span>)</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <p class="eyebrow">THE COLLECTION</p>
+        <h1>Books for every <em>kind of curious.</em></h1>
+        <p>
+          Explore our catalogue. Search by title or filter by genre to find a
+          story that speaks to you.
+        </p>
+      </section>
+      <section class="section section-light">
+        <div class="catalogue-tools">
+          <label class="search-label" for="book-search"
+            >Search the collection</label
+          ><input
+            autocomplete="off"
+            id="book-search"
+            placeholder="Search by title or author…"
+            type="search"
+          />
+          <div
+            aria-label="Filter books by genre"
+            class="filter-row"
+            role="group"
+          >
+            <button class="filter-button active" data-filter="all">
+              All books</button
+            ><button class="filter-button" data-filter="fiction">Fiction</button
+            ><button class="filter-button" data-filter="classics">
+              Classics</button
+            ><button class="filter-button" data-filter="nonfiction">
+              Non-fiction
+            </button>
+          </div>
+          <p aria-live="polite" class="result-count" id="book-count">
+            Showing 9 titles
+          </p>
+          <label for="book-sort">Sort by print price</label
+          ><select id="book-sort">
+            <option value="default">Featured</option>
+            <option value="asc">Low to high</option>
+            <option value="desc">High to low</option>
+          </select>
+        </div>
+        <p class="catalogue-description">
+          Choose a print edition or explore our original short reads, available
+          as lower-priced PDF eBooks.
+        </p>
+        <p id="cart-feedback" role="status"></p>
+        <div class="book-grid" id="book-grid">
+          <article
+            class="book-card"
+            data-genre="fiction"
+            data-search="the midnight library matt haig"
+          >
+            <div class="book-cover cover-green">
+              <span>THE MIDNIGHT<br />LIBRARY</span><small>MATT HAIG</small>
+            </div>
+            <div class="book-info">
+              <p class="eyebrow">FICTION</p>
+              <h2>The Midnight Library</h2>
+              <p class="book-description">
+                A woman explores alternate versions of her life and the choices
+                that shape them.
+              </p>
+              <p>Matt Haig</p>
+              <strong>$24.00</strong
+              ><button
+                class="button button-dark add-cart"
+                data-price="24.00"
+                type="button"
+              >
+                Add print edition
+              </button>
+            </div>
+          </article>
+          <article
+            class="book-card"
+            data-genre="classics"
+            data-search="pride and prejudice jane austen"
+          >
+            <div class="book-cover cover-cream">
+              <span>PRIDE &amp;<br />PREJUDICE</span><small>JANE AUSTEN</small>
+            </div>
+            <div class="book-info">
+              <p class="eyebrow">CLASSICS</p>
+              <h2>Pride and Prejudice</h2>
+              <p class="book-description">
+                A witty classic about love, family and social expectations.
+              </p>
+              <p>Jane Austen</p>
+              <strong>$19.00</strong
+              ><button
+                class="button button-dark add-cart"
+                data-price="19.00"
+                type="button"
+              >
+                Add print edition
+              </button>
+            </div>
+          </article>
+          <article
+            class="book-card"
+            data-genre="fiction"
+            data-search="where the crawdads sing delia owens"
+          >
+            <div class="book-cover cover-rust">
+              <span>WHERE THE<br />CRAWDADS SING</span
+              ><small>DELIA OWENS</small>
+            </div>
+            <div class="book-info">
+              <p class="eyebrow">FICTION</p>
+              <h2>Where the Crawdads Sing</h2>
+              <p class="book-description">
+                A coming-of-age mystery set amid the marshes of North Carolina.
+              </p>
+              <p>Delia Owens</p>
+              <strong>$22.00</strong
+              ><button
+                class="button button-dark add-cart"
+                data-price="22.00"
+                type="button"
+              >
+                Add print edition
+              </button>
+            </div>
+          </article>
+          <article
+            class="book-card"
+            data-genre="nonfiction"
+            data-search="atomic habits james clear"
+          >
+            <div class="book-cover cover-blue">
+              <span>ATOMIC<br />HABITS</span><small>JAMES CLEAR</small>
+            </div>
+            <div class="book-info">
+              <p class="eyebrow">NON-FICTION</p>
+              <h2>Atomic Habits</h2>
+              <p class="book-description">
+                Practical ideas for building small habits and lasting routines.
+              </p>
+              <p>James Clear</p>
+              <strong>$26.00</strong
+              ><button
+                class="button button-dark add-cart"
+                data-price="26.00"
+                type="button"
+              >
+                Add print edition
+              </button>
+            </div>
+          </article>
+          <article
+            class="book-card"
+            data-genre="classics"
+            data-search="the great gatsby f scott fitzgerald"
+          >
+            <div class="book-cover cover-gold">
+              <span>THE GREAT<br />GATSBY</span
+              ><small>F. SCOTT FITZGERALD</small>
+            </div>
+            <div class="book-info">
+              <p class="eyebrow">CLASSICS</p>
+              <h2>The Great Gatsby</h2>
+              <p class="book-description">
+                A classic exploration of ambition, wealth and longing.
+              </p>
+              <p>F. Scott Fitzgerald</p>
+              <strong>$18.00</strong
+              ><button
+                class="button button-dark add-cart"
+                data-price="18.00"
+                type="button"
+              >
+                Add print edition
+              </button>
+            </div>
+          </article>
+          <article
+            class="book-card"
+            data-genre="nonfiction"
+            data-search="educated tara westover"
+          >
+            <div class="book-cover cover-plum">
+              <span>EDUCATED</span><small>TARA WESTOVER</small>
+            </div>
+            <div class="book-info">
+              <p class="eyebrow">NON-FICTION</p>
+              <h2>Educated</h2>
+              <p class="book-description">
+                A memoir about education, family and self-discovery.
+              </p>
+              <p>Tara Westover</p>
+              <strong>$25.00</strong
+              ><button
+                class="button button-dark add-cart"
+                data-price="25.00"
+                type="button"
+              >
+                Add print edition
+              </button>
+            </div>
+          </article>
+          <article
+            class="book-card"
+            data-genre="fiction"
+            data-search="the lantern at low tide the reading corner"
+          >
+            <div class="book-cover cover-green">
+              <span>THE LANTERN AT LOW TIDE</span
+              ><small>THE READING CORNER</small>
+            </div>
+            <div class="book-info">
+              <p class="eyebrow">ORIGINAL SHORT READ</p>
+              <h2>The Lantern at Low Tide</h2>
+              <p class="book-description">
+                A short original story inspired by the coast and quiet
+                discovery.
+              </p>
+              <p>The Reading Corner</p>
+              <button
+                class="button button-dark add-cart"
+                data-price="14.00"
+                type="button"
+              >
+                Print · $14.00</button
+              ><button
+                class="button button-gold add-cart"
+                data-ebook="the-lantern"
+                data-price="4.00"
+                type="button"
+              >
+                PDF eBook · $4.00
+              </button>
+            </div>
+          </article>
+          <article
+            class="book-card"
+            data-genre="fiction"
+            data-search="the paper garden the reading corner"
+          >
+            <div class="book-cover cover-rust">
+              <span>THE PAPER GARDEN</span><small>THE READING CORNER</small>
+            </div>
+            <div class="book-info">
+              <p class="eyebrow">ORIGINAL SHORT READ</p>
+              <h2>The Paper Garden</h2>
+              <p class="book-description">
+                An original short read about imagination and renewal.
+              </p>
+              <p>The Reading Corner</p>
+              <button
+                class="button button-dark add-cart"
+                data-price="15.00"
+                type="button"
+              >
+                Print · $15.00</button
+              ><button
+                class="button button-gold add-cart"
+                data-ebook="paper-garden"
+                data-price="5.00"
+                type="button"
+              >
+                PDF eBook · $5.00
+              </button>
+            </div>
+          </article>
+          <article
+            class="book-card"
+            data-genre="nonfiction"
+            data-search="quiet pages the reading corner"
+          >
+            <div class="book-cover cover-blue">
+              <span>QUIET PAGES</span><small>THE READING CORNER</small>
+            </div>
+            <div class="book-info">
+              <p class="eyebrow">ORIGINAL SHORT READ</p>
+              <h2>Quiet Pages</h2>
+              <p class="book-description">
+                A short reflective read for moments of stillness.
+              </p>
+              <p>The Reading Corner</p>
+              <button
+                class="button button-dark add-cart"
+                data-price="12.00"
+                type="button"
+              >
+                Print · $12.00</button
+              ><button
+                class="button button-gold add-cart"
+                data-ebook="quiet-pages"
+                data-price="3.50"
+                type="button"
+              >
+                PDF eBook · $3.50
+              </button>
+            </div>
+          </article>
+        </div>
+        <p class="empty-state" hidden="" id="no-results">
+          No books match your search. Try another title or genre.
+        </p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <a class="brand footer-brand" href="index.html"
+            ><span class="brand-mark">R</span
+            ><span class="brand-name"
+              >THE READING CORNER<small
+                >BOOKS · STORIES · DISCOVERY</small
+              ></span
+            ></a
+          >
+          <p class="footer-note">
+            A thoughtful place to discover your next favourite story.
+          </p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <a href="books.html">Browse books</a><a href="about.html">Our story</a
+          ><a href="gallery.html">Behind the scenes</a>
+        </div>
+        <div>
+          <h2>Get in touch</h2>
+          <a href="contact.html">Contact us</a
+          ><span>Online enquiries via the contact form</span>
+          <div class="social-section">
+            <h3>Explore social media</h3>
+            <div class="social-links">
+              <a
+                aria-label="Visit Facebook homepage (new tab)"
+                href="https://www.facebook.com/"
+                rel="noopener noreferrer"
+                target="_blank"
+                ><img
+                  alt="Facebook"
+                  loading="lazy"
+                  src="images/facebook.svg" /></a
+              ><a
+                aria-label="Visit Instagram homepage (new tab)"
+                href="https://www.instagram.com/"
+                rel="noopener noreferrer"
+                target="_blank"
+                ><img
+                  alt="Instagram"
+                  loading="lazy"
+                  src="images/instagram.svg" /></a
+              ><a
+                aria-label="Visit Tiktok homepage (new tab)"
+                href="https://www.tiktok.com/"
+                rel="noopener noreferrer"
+                target="_blank"
+                ><img alt="Tiktok" loading="lazy" src="images/tiktok.svg"
+              /></a>
+            </div>
+          </div>
+          <a href="contact.html#privacy">Privacy and delivery</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> The Reading Corner</span
+        ><span>Made for readers, one story at a time.</span>
+      </div>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
