@@ -1,162 +1,217 @@
 <!doctype html>
-
 <html lang="en-AU">
   <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
-      content="Explore book collections and gift ideas from The Reading Corner."
       name="description"
+      content="Explore selected book offers and affordable digital editions at The Reading Corner."
     />
-    <meta content="#17251f" name="theme-color" />
+    <meta name="theme-color" content="#17251f" />
+
     <title>Offers | The Reading Corner</title>
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link href="css/style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
   </head>
+
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
+
     <header class="site-header">
       <div class="header-inner">
-        <a aria-label="The Reading Corner home" class="brand" href="index.html">
-          <span aria-hidden="true" class="brand-mark">R</span>
-          <span class="brand-name"
-            >THE READING CORNER<small>BOOKS · STORIES · DISCOVERY</small></span
-          >
+        <a class="brand" href="index.html" aria-label="The Reading Corner home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+
+          <span class="brand-name">
+            THE READING CORNER
+            <small>BOOKS · STORIES · DISCOVERY</small>
+          </span>
         </a>
+
         <button
+          class="menu-toggle"
           aria-controls="primary-nav"
           aria-expanded="false"
           aria-label="Open navigation"
-          class="menu-toggle"
         >
           ☰
         </button>
-        <nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
-          <a href="index.html">Home</a><a href="books.html">Books</a
-          ><a href="about.html">About</a><a href="gallery.html">Gallery</a
-          ><a aria-current="page" href="offers.html">Offers</a
-          ><a href="contact.html">Contact</a
-          ><a href="cart.html">Cart (<span class="cart-count">0</span>)</a>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="books.html">Books</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="offers.html" aria-current="page">Offers</a>
+          <a href="contact.html">Contact</a>
+          <a href="cart.html"> Cart (<span class="cart-count">0</span>) </a>
         </nav>
       </div>
     </header>
+
     <main id="main">
       <section class="page-hero">
-        <p class="eyebrow">SOMETHING SPECIAL</p>
-        <h1>Thoughtful picks.<br /><em>Beautifully shared.</em></h1>
+        <p class="eyebrow">THE READING CORNER OFFERS</p>
+
+        <h1>Good stories. <em>Greater value.</em></h1>
+
         <p>
-          Explore collections and gift inspiration for the readers in your life.
+          Discover affordable reading options and selected editions from our
+          online bookstore.
         </p>
       </section>
+
+      <section class="section section-light offer-feature">
+        <img
+          src="images/gift-books.svg"
+          alt="A beautifully arranged collection of gift books"
+          loading="lazy"
+        />
+
+        <div>
+          <p class="eyebrow">DIGITAL READING COLLECTION</p>
+
+          <h2>More stories, <em>less spending.</em></h2>
+
+          <p>
+            Explore our original short reads in PDF format, available at lower
+            prices than their print editions.
+          </p>
+
+          <a class="button button-dark" href="books.html">
+            Browse the collection
+          </a>
+        </div>
+      </section>
+
       <section class="section section-light">
-        <div class="offer-feature">
-          <img
-            alt="Illustration of an elegant book gift with a gold ribbon"
-            loading="lazy"
-            src="images/gift-books.svg"
-          />
-          <div>
-            <p class="eyebrow">THE GIFT EDIT</p>
-            <h2>Give the gift of <em>a good story.</em></h2>
-            <p>
-              From timeless classics to contemporary favourites, a book is a
-              personal gift that can be revisited again and again.
-            </p>
-            <a class="button button-dark" href="books.html">Browse books</a>
-          </div>
+        <div class="section-heading">
+          <p class="eyebrow">SELECTED EDITIONS</p>
+
+          <h2>Discover your <em>next read.</em></h2>
         </div>
-        <div class="section-heading align-left">
-          <p class="eyebrow">CURATED COLLECTIONS</p>
-          <h2>Choose your <em>reading mood.</em></h2>
-        </div>
+
         <div class="offer-grid">
-          <article>
-            <span>01</span>
-            <h3>The slow Sunday edit</h3>
-            <p>
-              Gentle reads and thoughtful non-fiction for a quieter afternoon.
-            </p>
+          <article class="offer-card">
+            <p class="eyebrow">SAVE $10.00</p>
+
+            <h3>The Lantern at Low Tide</h3>
+
+            <p>Print edition: $14.00</p>
+            <p><strong>PDF edition: $4.00</strong></p>
+
+            <a class="button button-dark" href="books.html">
+              Explore edition
+            </a>
           </article>
-          <article>
-            <span>02</span>
-            <h3>For the curious mind</h3>
-            <p>Books that introduce fresh ideas and different perspectives.</p>
+
+          <article class="offer-card">
+            <p class="eyebrow">SAVE $10.00</p>
+
+            <h3>The Paper Garden</h3>
+
+            <p>Print edition: $15.00</p>
+            <p><strong>PDF edition: $5.00</strong></p>
+
+            <a class="button button-dark" href="books.html">
+              Explore edition
+            </a>
           </article>
-          <article>
-            <span>03</span>
-            <h3>Timeless stories</h3>
-            <p>Classic literature to revisit, discover and share.</p>
+
+          <article class="offer-card">
+            <p class="eyebrow">SAVE $8.50</p>
+
+            <h3>Quiet Pages</h3>
+
+            <p>Print edition: $12.00</p>
+            <p><strong>PDF edition: $3.50</strong></p>
+
+            <a class="button button-dark" href="books.html">
+              Explore edition
+            </a>
           </article>
         </div>
       </section>
     </main>
+
     <footer class="site-footer">
       <div class="footer-grid">
         <div>
-          <a class="brand footer-brand" href="index.html"
-            ><span class="brand-mark">R</span
-            ><span class="brand-name"
-              >THE READING CORNER<small
-                >BOOKS · STORIES · DISCOVERY</small
-              ></span
-            ></a
-          >
+          <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark">R</span>
+            <span class="brand-name">
+              THE READING CORNER
+              <small>BOOKS · STORIES · DISCOVERY</small>
+            </span>
+          </a>
+
           <p class="footer-note">
             A thoughtful place to discover your next favourite story.
           </p>
         </div>
+
         <div>
           <h2>Explore</h2>
-          <a href="books.html">Browse books</a><a href="about.html">Our story</a
-          ><a href="gallery.html">Behind the scenes</a>
+          <a href="books.html">Browse books</a>
+          <a href="about.html">Our story</a>
+          <a href="gallery.html">Behind the scenes</a>
         </div>
+
         <div>
           <h2>Get in touch</h2>
-          <a href="contact.html">Contact us</a
-          ><span>Online enquiries via the contact form</span>
+          <a href="contact.html">Contact us</a>
+          <span>Online enquiries via the contact form</span>
+
           <div class="social-section">
             <h3>Explore social media</h3>
+
             <div class="social-links">
               <a
-                aria-label="Visit Facebook homepage (new tab)"
                 href="https://www.facebook.com/"
-                rel="noopener noreferrer"
                 target="_blank"
-                ><img
-                  alt="Facebook"
-                  loading="lazy"
-                  src="images/facebook.svg" /></a
-              ><a
-                aria-label="Visit Instagram homepage (new tab)"
+                rel="noopener noreferrer"
+                aria-label="Visit Facebook homepage (new tab)"
+              >
+                <img src="images/facebook.svg" alt="Facebook" />
+              </a>
+
+              <a
                 href="https://www.instagram.com/"
-                rel="noopener noreferrer"
                 target="_blank"
-                ><img
-                  alt="Instagram"
-                  loading="lazy"
-                  src="images/instagram.svg" /></a
-              ><a
-                aria-label="Visit Tiktok homepage (new tab)"
+                rel="noopener noreferrer"
+                aria-label="Visit Instagram homepage (new tab)"
+              >
+                <img src="images/instagram.svg" alt="Instagram" />
+              </a>
+
+              <a
                 href="https://www.tiktok.com/"
-                rel="noopener noreferrer"
                 target="_blank"
-                ><img alt="Tiktok" loading="lazy" src="images/tiktok.svg"
-              /></a>
+                rel="noopener noreferrer"
+                aria-label="Visit TikTok homepage (new tab)"
+              >
+                <img src="images/tiktok.svg" alt="TikTok" />
+              </a>
             </div>
           </div>
+
           <a href="contact.html#privacy">Privacy and delivery</a>
         </div>
       </div>
+
       <div class="footer-bottom">
-        <span>© <span id="year"></span> The Reading Corner</span
-        ><span>Made for readers, one story at a time.</span>
+        <span>© <span id="year"></span> The Reading Corner</span>
+        <span>Made for readers, one story at a time.</span>
       </div>
     </footer>
+
     <script src="js/script.js"></script>
   </body>
 </html>
